@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-11-29T19:15:07.214586+00:00",
+  "checkedAt": "2026-11-30T01:24:29.665706+00:00",
   "ngay": "30/11/2026",
-  "gio": "02:15 30/11/2026",
+  "gio": "08:24 30/11/2026",
   "status": "degraded",
   "published": 11,
-  "sourcesOk": 4,
+  "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourcesFailed": [
     {
@@ -23,10 +23,6 @@
     {
       "nguon": "Cơ sở dữ liệu quốc gia về pháp luật",
       "loi": "HTTP 403"
-    },
-    {
-      "nguon": "Bộ Công an",
-      "loi": "hết thời gian chờ"
     }
   ],
   "processed": 8,
@@ -45,11 +41,11 @@
     },
     {
       "code": "08/2022/NĐ-CP",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 4032 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4033 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)"
     },
     {
       "code": "100/2015/QH13",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 3892 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 3893 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)"
     },
     {
       "code": "105/2016/QH13",
@@ -73,7 +69,7 @@
     },
     {
       "code": "15/2023/QH15",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 3908 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 3909 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "16/2012/QH13",
@@ -97,7 +93,7 @@
     },
     {
       "code": "20/2021/TT-BYT",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 4054 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4055 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "23/2024/TT-BYT",
