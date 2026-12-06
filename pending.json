@@ -57,8 +57,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=205092&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3802 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)",
-    "lastAttempt": "2026-12-05T10:43:43.694092+00:00"
+    "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "08/2026/TT-BYT",
@@ -86,8 +86,8 @@
     "url": "https://vanban.chinhphu.vn/?classid=1&docid=183216&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3662 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)",
-    "lastAttempt": "2026-12-05T10:43:43.694092+00:00"
+    "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "105/2016/QH13",
@@ -182,8 +182,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=207396&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3678 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-05T10:43:43.694092+00:00"
+    "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "150/2006/NĐ-CP",
@@ -296,8 +296,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=204797&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3824 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-05T10:43:43.694092+00:00"
+    "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "200/2026/NĐ-CP",
@@ -375,7 +375,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-05T01:48:47.661419+00:00"
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "327/2026/NĐ-CP",
@@ -410,7 +410,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-05T01:48:47.661419+00:00"
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "35/2024/TT-BYT",
@@ -421,7 +421,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-05T01:48:47.661419+00:00"
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "356/2025/NĐ-CP",
@@ -432,7 +432,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-05T01:48:47.661419+00:00"
+    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
   },
   {
     "code": "38/2024/TT-BYT",
