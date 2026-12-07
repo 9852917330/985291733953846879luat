@@ -58,7 +58,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "08/2026/TT-BYT",
@@ -87,7 +87,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "105/2016/QH13",
@@ -183,7 +183,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "150/2006/NĐ-CP",
@@ -297,7 +297,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T08:53:38.927129+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "200/2026/NĐ-CP",
@@ -576,7 +576,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T01:00:15.025763+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "96/2016/NĐ-CP",
@@ -587,7 +587,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T01:00:15.025763+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "96/2023/NĐ-CP",
@@ -598,7 +598,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T01:00:15.025763+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   },
   {
     "code": "98/2021/NĐ-CP",
@@ -609,6 +609,6 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-06T01:00:15.025763+00:00"
+    "lastAttempt": "2026-12-07T08:29:45.766737+00:00"
   }
 ]
