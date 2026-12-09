@@ -1,17 +1,13 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-08T20:29:42.675965+00:00",
+  "checkedAt": "2026-12-09T05:49:02.085476+00:00",
   "ngay": "09/12/2026",
-  "gio": "03:29 09/12/2026",
+  "gio": "12:49 09/12/2026",
   "status": "degraded",
   "published": 11,
-  "sourcesOk": 4,
+  "sourcesOk": 5,
   "sourcesTotal": 9,
   "sourcesFailed": [
-    {
-      "nguon": "Cổng văn bản Chính phủ",
-      "loi": "HTTP 403"
-    },
     {
       "nguon": "Bộ Y tế",
       "loi": "hết thời gian chờ"
@@ -53,11 +49,11 @@
     },
     {
       "code": "105/2016/QH13",
-      "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 3140 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "105/2025/NĐ-CP",
-      "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4020 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "106/2025/NĐ-CP",
@@ -105,7 +101,7 @@
     },
     {
       "code": "254/2026/NĐ-CP",
-      "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4290 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "26/2025/TT-BYT",
