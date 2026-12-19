@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-19T07:57:52.949773+00:00",
+  "checkedAt": "2026-12-19T14:13:21.415092+00:00",
   "ngay": "19/12/2026",
-  "gio": "14:57 19/12/2026",
+  "gio": "21:13 19/12/2026",
   "status": "degraded",
   "published": 11,
   "sourcesOk": 5,
@@ -53,7 +53,7 @@
     },
     {
       "code": "105/2025/NĐ-CP",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 4480 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức"
     },
     {
       "code": "106/2025/NĐ-CP",
