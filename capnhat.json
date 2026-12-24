@@ -1,11 +1,11 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-23T22:58:22.043970+00:00",
+  "checkedAt": "2026-12-24T03:17:14.425566+00:00",
   "ngay": "24/12/2026",
-  "gio": "05:58 24/12/2026",
+  "gio": "10:17 24/12/2026",
   "status": "degraded",
   "published": 11,
-  "sourcesOk": 5,
+  "sourcesOk": 4,
   "sourcesTotal": 9,
   "sourcesFailed": [
     {
@@ -23,11 +23,15 @@
     {
       "nguon": "Cơ sở dữ liệu quốc gia về pháp luật",
       "loi": "HTTP 403"
+    },
+    {
+      "nguon": "Bộ Công an",
+      "loi": "Trang rỗng"
     }
   ],
   "processed": 8,
   "publishedNow": 0,
-  "pending": 75,
+  "pending": 76,
   "catalogTotal": 40,
   "catalogDone": 11,
   "catalogBlocked": [
@@ -81,7 +85,7 @@
     },
     {
       "code": "163/2025/NĐ-CP",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 4206 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4530 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "18/2026/TT-BYT",
