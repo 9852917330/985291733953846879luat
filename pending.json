@@ -98,7 +98,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa lấy được toàn văn — trang chi tiết 2560 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T17:46:08.475793+00:00"
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "105/2025/NĐ-CP",
@@ -109,8 +109,8 @@
     "origin": "catalog",
     "recheck": false,
     "mota": "Sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 106/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy, chữa cháy và c",
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3889 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T17:46:08.475793+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 4194 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "106/2025/NĐ-CP",
@@ -161,7 +161,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-24T17:46:08.475793+00:00"
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "148/2025/NĐ-CP",
@@ -230,6 +230,12 @@
     "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2018-tt-byt-27152.htm",
     "origin": "catalog",
     "recheck": true
+  },
+  {
+    "code": "16/2020/TT-BYT",
+    "mota": "Sửa đổi, bổ sung một số điều của Thông tư số 16/2020/TT-BYT ngày 29 tháng 10 năm 2020 của Bộ trưởng Bộ Y tế ban hành tiêu chuẩn và hướng dẫn xét tặng giải thưởng Hải Thượng Lãn Ông về công tác y dược cổ truyền đã được sửa đổi, bổ sung tại Thông tư số 24/2024/TT-BYT",
+    "url": "",
+    "origin": "discovery"
   },
   {
     "code": "163/2025/NĐ-CP",
@@ -327,6 +333,12 @@
     "origin": "discovery"
   },
   {
+    "code": "24/2024/TT-BYT",
+    "mota": "Sửa đổi, bổ sung một số điều của Thông tư số 16/2020/TT-BYT ngày 29 tháng 10 năm 2020 của Bộ trưởng Bộ Y tế ban hành tiêu chuẩn và hướng dẫn xét tặng giải thưởng Hải Thượng Lãn Ông về công tác y dược cổ truyền đã được sửa đổi, bổ sung tại Thông tư số 24/2024/TT-BYT",
+    "url": "",
+    "origin": "discovery"
+  },
+  {
     "code": "254/2026/NĐ-CP",
     "title": "Hóa đơn điện tử — nền pháp lý vừa đổi",
     "cat": "gia",
@@ -335,7 +347,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa lấy được toàn văn — trang chi tiết 4641 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T17:46:08.475793+00:00"
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "26/2025/TT-BYT",
@@ -618,7 +630,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa lấy được toàn văn — trang chi tiết 3173 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T10:40:25.573633+00:00"
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "96/2016/NĐ-CP",
@@ -628,8 +640,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=185935&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3881 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T10:40:25.573633+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 4186 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "96/2023/NĐ-CP",
@@ -639,8 +651,8 @@
     "url": "https://vanban.chinhphu.vn/?classid=1&docid=209491&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3766 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T10:40:25.573633+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 4071 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   },
   {
     "code": "98/2021/NĐ-CP",
@@ -650,7 +662,7 @@
     "url": "https://vanban.chinhphu.vn/?classid=1&docid=204442&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3674 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-24T10:40:25.573633+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 3979 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-25T10:36:56.652318+00:00"
   }
 ]

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-25T03:09:20.970106+00:00",
+  "checkedAt": "2026-12-25T10:36:56.652318+00:00",
   "ngay": "25/12/2026",
-  "gio": "10:09 25/12/2026",
+  "gio": "17:36 25/12/2026",
   "status": "degraded",
   "published": 11,
   "sourcesOk": 5,
@@ -27,7 +27,7 @@
   ],
   "processed": 8,
   "publishedNow": 0,
-  "pending": 76,
+  "pending": 78,
   "catalogTotal": 40,
   "catalogDone": 11,
   "catalogBlocked": [
@@ -53,7 +53,7 @@
     },
     {
       "code": "105/2025/NĐ-CP",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 3889 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4194 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "106/2025/NĐ-CP",
