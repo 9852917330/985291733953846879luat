@@ -97,8 +97,8 @@
     "url": "https://vanban.chinhphu.vn/?classid=1&docid=184569&pageid=27160&typegroupid=3",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 2549 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-28T06:39:37.192626+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 2556 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "105/2025/NĐ-CP",
@@ -109,8 +109,8 @@
     "origin": "catalog",
     "recheck": false,
     "mota": "Sửa đổi, bổ sung một số điều của Nghị định số 169/2025/NĐ-CP ngày 30 tháng 6 năm 2025 của Chính phủ quy định hoạt động khoa học, công nghệ, đổi mới sáng tạo và sản phẩm, dịch vụ về dữ liệu; Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; Nghị định số 106/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy, chữa cháy và c",
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 4313 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-28T06:39:37.192626+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 3947 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "106/2025/NĐ-CP",
@@ -161,7 +161,7 @@
     "origin": "catalog",
     "recheck": false,
     "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức",
-    "lastAttempt": "2026-12-28T06:39:37.192626+00:00"
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "148/2025/NĐ-CP",
@@ -352,8 +352,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=218689&pageid=27160&typegroupid=4",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 4747 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-28T06:39:37.192626+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 4161 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "26/2025/TT-BYT",
@@ -549,6 +549,12 @@
     "origin": "discovery"
   },
   {
+    "code": "52/2024/TT-BYT",
+    "mota": "Sửa đổi, bổ sung một số điều của Thông tư số 52/2024/TT-BYT ngày 31 tháng 12 năm 2024 của Bộ trưởng Bộ Y tế ban hành quy chuẩn kỹ thuật quốc gia và quy định kiểm tra, giám sát chất lượng nước sạch sử dụng cho mục đích sinh hoạt",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220921",
+    "origin": "discovery"
+  },
+  {
     "code": "52/2026/QH16",
     "mota": "Ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm số 52/2026/QH16",
     "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220758",
@@ -570,6 +576,12 @@
     "recheck": true
   },
   {
+    "code": "55/2026/QH16",
+    "mota": "Ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tác hại của thuốc lá số 55/2026/QH16",
+    "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220907",
+    "origin": "discovery"
+  },
+  {
     "code": "59/2020/QH14",
     "title": "Luật Doanh nghiệp, sửa đổi bổ sung năm 2025",
     "cat": "dn",
@@ -588,8 +600,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=200449&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3908 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)",
-    "lastAttempt": "2026-12-27T23:56:46.808139+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 3673 ký tự, 0 điều, thử 2 tệp (là văn bản khác, là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "72/2020/QH14",
@@ -599,8 +611,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=202613&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3932 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-27T23:56:46.808139+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 3697 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "84/2015/QH13",
@@ -610,8 +622,8 @@
     "url": "https://vanban.chinhphu.vn/?docid=180606&pageid=27160",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 3953 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-27T23:56:46.808139+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 3717 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "87/2026/NĐ-CP",
@@ -630,8 +642,8 @@
     "url": "https://vanban.chinhphu.vn/?classid=1&docid=217386&pageid=27160&typegroupid=4",
     "origin": "catalog",
     "recheck": false,
-    "reason": "Chưa lấy được toàn văn — trang chi tiết 4353 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
-    "lastAttempt": "2026-12-27T23:56:46.808139+00:00"
+    "reason": "Chưa lấy được toàn văn — trang chi tiết 3884 ký tự, 0 điều, thử 1 tệp (là văn bản khác)",
+    "lastAttempt": "2026-12-29T09:38:58.166847+00:00"
   },
   {
     "code": "91/2025/QH15",
