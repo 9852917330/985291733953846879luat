@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2026-12-29T23:40:47.160613+00:00",
+  "checkedAt": "2026-12-30T06:32:24.450590+00:00",
   "ngay": "30/12/2026",
-  "gio": "06:40 30/12/2026",
+  "gio": "13:32 30/12/2026",
   "status": "degraded",
   "published": 11,
   "sourcesOk": 5,
@@ -27,7 +27,7 @@
   ],
   "processed": 8,
   "publishedNow": 0,
-  "pending": 82,
+  "pending": 83,
   "catalogTotal": 40,
   "catalogDone": 11,
   "catalogBlocked": [
@@ -49,11 +49,11 @@
     },
     {
       "code": "105/2016/QH13",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 2556 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 2560 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "105/2025/NĐ-CP",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 3947 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4327 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "106/2025/NĐ-CP",
@@ -101,7 +101,7 @@
     },
     {
       "code": "254/2026/NĐ-CP",
-      "reason": "Chưa lấy được toàn văn — trang chi tiết 4161 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4200 ký tự, 0 điều, thử 1 tệp (là văn bản khác)"
     },
     {
       "code": "26/2025/TT-BYT",
