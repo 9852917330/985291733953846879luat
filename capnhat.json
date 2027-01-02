@@ -1,8 +1,8 @@
 {
   "schemaVersion": 4,
-  "checkedAt": "2027-01-02T06:21:20.325148+00:00",
+  "checkedAt": "2027-01-02T14:30:01.765338+00:00",
   "ngay": "02/01/2027",
-  "gio": "13:21 02/01/2027",
+  "gio": "21:30 02/01/2027",
   "status": "degraded",
   "published": 11,
   "sourcesOk": 5,
@@ -41,7 +41,7 @@
     },
     {
       "code": "08/2022/NĐ-CP",
-      "reason": "Chưa tìm được trang chi tiết trên nguồn chính thức"
+      "reason": "Chưa lấy được toàn văn — trang chi tiết 4294 ký tự, 1 điều, thử 2 tệp (là văn bản khác, là văn bản khác)"
     },
     {
       "code": "100/2015/QH13",
